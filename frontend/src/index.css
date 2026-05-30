@@ -1,0 +1,204 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
+    "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
+    monospace;
+}
+
+.nav-link {
+  margin-left: 40px;
+}
+
+#supportHero {
+  background-color: rgb(56, 126, 209);
+  color: white;
+}
+
+#supportHero a {
+  color: white;
+}
+
+#supportWrapper {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 150px;
+}
+
+#supportHero input {
+  padding: 20px 50px;
+  width: 100%;
+  font-size: 20px;
+  border-radius: 10px;
+  border: none;
+}
+
+/* personal try */
+.list-style {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  font-size: 16px;
+  line-height: 2;
+  margin-block-start: 1em;
+  margin-block-end: 1em;
+  margin-inline-start: 0px;
+  margin-inline-end: 0px;
+  padding-inline-start: 40px;
+  display: block;
+  min-width: 100%;
+}
+
+.nav-head {
+  font-size: 1.125rem;
+  font-weight: 500;
+  margin-bottom: 10px;
+  color: #666;
+}
+
+.Info {
+  font-size: 0.65rem;
+  margin-top: 0;
+  margin-bottom: 10px;
+  width: 100%;
+  text-align: center;
+  padding: 0%;
+}
+
+.Links {
+  font-size: 16px;
+  font-weight: 500;
+}
+/* 
+.nav-head ul li a :hover {
+  color: #0066cc;
+}
+
+.list-style .nav-head ul li a:hover {
+  color: #0066cc;
+} */
+
+/* a.text-muted.Links:hover {
+  color: #0066cc;
+} */
+
+ul.list-style a:hover {
+  color: #0066cc;
+}
+
+li.text-muted.Links :hover {
+  color: #0066cc;
+}
+
+.footer-info {
+  background-color: #f9f9f9; /* Light background for a clean look */
+  padding: 20px;
+  line-height: 1.5;
+  font-family: Arial, sans-serif;
+  border-top: 1px solid #ddd; /* Subtle border to separate footer */
+  font-size: 40px;
+  color: #757373;
+}
+
+.footer-info p.Info {
+  margin-bottom: 10px; /* Space between paragraphs */
+  color: #9b9b9b; /* Neutral text color for readability */
+  text-align: justify; /* Ensures all text aligns evenly */
+  width: 100%;
+  font-size: 0.8rem;
+  /* margin-top: 40px; */
+}
+
+.footer-info p.Info a {
+  color: #0066cc; /* Link color for emphasis */
+  text-decoration: none; /* Remove underline for links */
+}
+
+.footer-info p.Info a:hover {
+  text-decoration: underline; /* Add underline on hover */
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .footer-info {
+    font-size: 12px; /* Adjust font size for smaller screens */
+  }
+}
+
+footer ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  text-decoration: none;
+}
+
+ul {
+  display: block;
+  margin-block-start: 1em;
+  margin-block-end: 1em;
+  margin-inline-start: 0px;
+  margin-inline-end: 0px;
+  padding-inline-start: 40px;
+  unicode-bidi: isolate;
+  font-weight: 500;
+}
+
+.text-centre {
+  text-align: center;
+}
+
+.footer-graveyard-links ul li a {
+  color: #9b9b9b;
+  line-height: 4;
+  font-size: 0.8rem;
+}
+a {
+  text-decoration: none;
+  font-weight: 500;
+  cursor: pointer;
+  color: #387ed1;
+}
+
+.footer-graveyard-links ul li {
+  display: inline;
+  margin-right: 20px;
+  font-weight: 12px;
+}
+
+.footer-graveyard-links {
+  padding-bottom: 5px;
+}
+
+.footer-graveyard-links ul li a:hover {
+  color: #0066cc;
+}
+
+#supportHero {
+  background-color: rgb(56, 126, 209);
+  color: white;
+}
+
+#supportHero a {
+  color: white;
+  padding-inline: 0.45rem;
+}
+
+#supportWrapper {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 150px;
+}
+
+#supportHero input {
+  padding: 20px 50px;
+  width: 100%;
+  font-size: 20px;
+  border-radius: 10px;
+  border: none;
+}
